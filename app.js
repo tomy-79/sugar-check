@@ -364,7 +364,7 @@ function animatePageEntrance(pageId) {
     }
 
     const targets = section.querySelectorAll(
-      '.split-word, .anim-login-card, .anim-login-feature, .anim-hero-meta, .anim-hero-spotlight, .anim-step-card, .anim-cat-card, .anim-edu-card, .anim-product-card, .anim-scan-panel, .anim-chat-shell, .anim-profil-panel'
+      '.split-word, .anim-login-card, .anim-login-feature, .anim-hero-meta, .anim-hero-spotlight, .anim-home-ribbon, .anim-cat-card, .anim-showcase-card, .anim-lowsugar-card, .anim-product-card, .anim-scan-panel, .anim-chat-shell, .anim-profil-panel'
     );
     window.gsap.killTweensOf(targets);
     window.gsap.set(targets, { clearProps: 'all' });
@@ -386,19 +386,32 @@ function animatePageEntrance(pageId) {
     if (pageId === 'home') {
       const heroMeta = section.querySelectorAll('.anim-hero-meta');
       const heroSpot = section.querySelector('.anim-hero-spotlight');
+      const ribbon = section.querySelector('.anim-home-ribbon');
       if (heroMeta.length) window.gsap.from(heroMeta, { y: 14, opacity: 0, stagger: 0.07, duration: 0.52, delay: 0.08, ease: 'power3.out', clearProps: 'all' });
       if (heroSpot) window.gsap.from(heroSpot, { y: 18, opacity: 0, scale: 0.985, duration: 0.6, delay: 0.12, ease: 'power3.out', clearProps: 'all' });
-      [['.anim-step-card', '.anim-steps-grid'], ['.anim-cat-card', '.anim-cats-grid'], ['.anim-edu-card', '.anim-edu-grid']].forEach(([itemSel, grpSel]) => {
+      if (ribbon) window.gsap.from(ribbon, { y: 12, opacity: 0, duration: 0.45, delay: 0.16, ease: 'power3.out', clearProps: 'all' });
+      [['.anim-cat-card', '.anim-cats-grid'], ['.anim-lowsugar-card', '.anim-lowsugar-grid']].forEach(([itemSel, grpSel]) => {
         const items = section.querySelectorAll(itemSel);
         const grp = section.querySelector(grpSel);
         if (!items.length || !grp) return;
-        const inView = grp.getBoundingClientRect().top < window.innerHeight * 0.95;
+        const inView = grp.getBoundingClientRect().top < window.innerHeight * 0.96;
         if (inView || typeof window.ScrollTrigger === 'undefined') {
-          window.gsap.from(items, { y: 18, opacity: 0, stagger: 0.045, duration: 0.5, delay: 0.12, ease: 'power3.out', clearProps: 'all' });
+          window.gsap.from(items, { y: 16, opacity: 0, stagger: 0.04, duration: 0.48, delay: 0.12, ease: 'power3.out', clearProps: 'all' });
         } else {
           window.gsap.from(items, {
-            y: 18, opacity: 0, stagger: 0.045, duration: 0.5, ease: 'power3.out', clearProps: 'all',
-            scrollTrigger: { trigger: grp, start: 'top 92%', once: true }
+            y: 16, opacity: 0, stagger: 0.04, duration: 0.48, ease: 'power3.out', clearProps: 'all',
+            scrollTrigger: { trigger: grp, start: 'top 94%', once: true }
+          });
+        }
+      });
+      section.querySelectorAll('.anim-showcase-card').forEach(card => {
+        const inView = card.getBoundingClientRect().top < window.innerHeight * 0.96;
+        if (inView || typeof window.ScrollTrigger === 'undefined') {
+          window.gsap.from(card, { y: 18, opacity: 0, duration: 0.52, ease: 'power3.out', clearProps: 'all' });
+        } else {
+          window.gsap.from(card, {
+            y: 18, opacity: 0, duration: 0.52, ease: 'power3.out', clearProps: 'all',
+            scrollTrigger: { trigger: card, start: 'top 94%', once: true }
           });
         }
       });
@@ -1043,6 +1056,83 @@ function goToCategory(category) {
 // =========================================================================
 // 6. HALAMAN PRODUK: 49 PRODUK, 7 KATEGORI & PERBANDINGAN DETAIL MAKS 6
 // =========================================================================
+const HOME_LOW_SUGAR_IDS = [
+  'ito-en-oiocha',
+  'almond-unsweetened-137',
+  'vsoy-unsweetened',
+  'air-kelapa-murni-200'
+];
+
+function renderHomeLowSugarShelf() {
+  const container = document.getElementById('home-low-sugar-shelf');
+  if (!container) return;
+
+  const items = HOME_LOW_SUGAR_IDS.map(getProductById).filter(Boolean);
+  container.innerHTML = items.map(p => {
+    const isCompared = appState.compareIds.includes(p.id);
+    const tspText = p.sugarPerPack === 0 ? '0 sdt' : `≈ ${toTeaspoons(p.sugarPerPack)} sdt`;
+    return `
+      <div class="anim-lowsugar-card card-interactive group bg-white rounded-3xl border ${isCompared ? 'border-[#0B3B36] ring-2 ring-[#0B3B36]/15' : 'border-slate-200/90 hover:border-[#0B3B36]/40'} shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="p-5 pb-3 flex flex-col items-center justify-center" style="background: linear-gradient(180deg, ${p.colorBg} 0%, #FFFFFF 100%)">
+          <div class="w-full flex items-center justify-end mb-1">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+              <span class="w-2 h-2 rounded-full bg-[#059669]"></span>
+              <span>${p.sugarPerPack}g Gula</span>
+            </span>
+          </div>
+          <div class="my-1 bottle-float cursor-pointer" onclick="openProductDetail('${p.id}')">
+            ${getBeverageSVG(p, 'w-20 h-20')}
+          </div>
+        </div>
+
+        <div class="px-5 pb-5 space-y-4 flex-1 flex flex-col justify-between">
+          <div class="space-y-1.5">
+            <div class="text-xs font-semibold text-[#0F766E]">${escapeHtml(p.brand)} &bull; ${escapeHtml(p.size)}</div>
+            <h3 class="font-display font-bold text-slate-900 text-base leading-snug line-clamp-1">${escapeHtml(p.name)}</h3>
+            <div class="flex items-center justify-between text-xs text-slate-600 pt-1">
+              <span class="font-bold text-[#059669]">${tspText}</span>
+              <span>${p.calories} kkal</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="openProductDetail('${p.id}')" class="btn-tactile min-h-[40px] px-3 py-2 rounded-xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-xs sm:text-sm font-bold">
+              Detail
+            </button>
+            <button type="button" onclick="compareFromHome('${p.id}')" class="btn-tactile min-h-[40px] px-3 py-2 rounded-xl text-xs sm:text-sm font-bold border ${
+              isCompared
+                ? 'bg-[#E6F4F1] text-[#0B3B36] border-[#0B3B36]'
+                : 'bg-white text-slate-700 border-slate-200 hover:border-[#0B3B36] hover:text-[#0B3B36]'
+            }">
+              ${isCompared ? 'Dipilih ✓' : 'Bandingkan'}
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function compareFromHome(productId) {
+  if (!appState.compareIds.includes(productId)) {
+    if (appState.compareIds.length >= MAX_COMPARE_ITEMS) {
+      showToast(`Maksimal ${MAX_COMPARE_ITEMS} produk untuk dibandingkan sekaligus.`, 'info');
+    } else {
+      appState.compareIds.push(productId);
+    }
+  }
+  renderProducts(false);
+  renderComparePanel();
+  renderHomeLowSugarShelf();
+  navigateTo('produk');
+  requestAnimationFrame(() => {
+    const panel = document.getElementById('compare-panel');
+    if (panel && !panel.classList.contains('hidden')) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+}
+
 function renderCategoryFilters() {
   const container = document.getElementById('category-filters');
   if (!container) return;
@@ -1210,12 +1300,14 @@ function toggleCompare(productId) {
   }
   renderProducts(false);
   renderComparePanel();
+  renderHomeLowSugarShelf();
 }
 
 function clearComparison() {
   appState.compareIds = [];
   renderProducts(false);
   renderComparePanel();
+  renderHomeLowSugarShelf();
 }
 
 function quickCompareDemo() {
@@ -1655,31 +1747,37 @@ async function startLiveCamera() {
     window.location.protocol === 'content:';
 
   if (isInsecure) {
-    showCameraError('Kamera Live diblokir browser karena file dibuka lewat file:// atau lampiran WhatsApp (content://). Untuk kamera live, jalankan lewat VS Code Live Server atau link HTTPS. Sementara itu, langsung klik tombol hijau "Ambil Foto Kamera" atau "Pilih dari Galeri" di atas — keduanya tetap bisa jalan sekarang!');
+    showCameraError('Kamera Live membutuhkan HTTPS atau server lokal (seperti VS Code Live Server / localhost). Kamu tetap bisa memakai tombol "Ambil Foto Kamera" atau "Pilih dari Galeri".');
     return;
   }
 
   if (typeof window.Html5Qrcode === 'undefined') {
-    showCameraError('Library pemindai barcode belum termuat (periksa koneksi internet). Kamu tetap bisa langsung memakai tombol "Ambil Foto Kamera" atau "Pilih dari Galeri" di atas.');
+    showCameraError('Library pemindai barcode belum termuat. Periksa koneksi internet lalu muat ulang halaman.');
     return;
+  }
+
+  // Bersihkan instance lama jika sebelumnya gagal start
+  if (appState.html5QrInstance) {
+    try {
+      await appState.html5QrInstance.clear();
+    } catch (_) {}
+    appState.html5QrInstance = null;
   }
 
   const qrConfig = { fps: 10, qrbox: { width: 240, height: 140 }, aspectRatio: 1.333 };
 
   try {
-    if (!appState.html5QrInstance) {
-      appState.html5QrInstance = new window.Html5Qrcode('qr-live-reader', {
-        formatsToSupport: [
-          window.Html5QrcodeSupportedFormats.EAN_13,
-          window.Html5QrcodeSupportedFormats.EAN_8,
-          window.Html5QrcodeSupportedFormats.UPC_A,
-          window.Html5QrcodeSupportedFormats.UPC_E,
-          window.Html5QrcodeSupportedFormats.CODE_128,
-          window.Html5QrcodeSupportedFormats.QR_CODE
-        ],
-        verbose: false
-      });
-    }
+    appState.html5QrInstance = new window.Html5Qrcode('qr-live-reader', {
+      formatsToSupport: [
+        window.Html5QrcodeSupportedFormats.EAN_13,
+        window.Html5QrcodeSupportedFormats.EAN_8,
+        window.Html5QrcodeSupportedFormats.UPC_A,
+        window.Html5QrcodeSupportedFormats.UPC_E,
+        window.Html5QrcodeSupportedFormats.CODE_128,
+        window.Html5QrcodeSupportedFormats.QR_CODE
+      ],
+      verbose: false
+    });
 
     try {
       await appState.html5QrInstance.start(
@@ -1689,7 +1787,6 @@ async function startLiveCamera() {
         () => {}
       );
     } catch (facingErr) {
-      // Fallback otomatis untuk webcam laptop yang menolak constraint facingMode
       const cameras = await window.Html5Qrcode.getCameras();
       if (!cameras || cameras.length === 0) throw facingErr;
       await appState.html5QrInstance.start(
@@ -1704,8 +1801,17 @@ async function startLiveCamera() {
     updateLiveCameraUI(true);
     showToast('Kamera live aktif! Arahkan ke barcode atau tekan Jepret.');
   } catch (err) {
-    showCameraError('Izin kamera ditolak atau perangkat kamera tidak tersedia. Pastikan izin kamera aktif di browser, atau langsung gunakan tombol "Ambil Foto Kamera" / "Pilih dari Galeri" di atas.');
+    appState.cameraRunning = false;
     updateLiveCameraUI(false);
+
+    const errName = (err && err.name) || '';
+    if (errName === 'NotAllowedError') {
+      showCameraError('Izin kamera diblokir di browser. Klik ikon gembok/izin di address bar lalu ubah Camera menjadi Izinkan/Allow.');
+    } else if (errName === 'NotReadableError') {
+      showCameraError('Kamera sedang digunakan aplikasi atau tab lain. Tutup aplikasi/tab lain yang memakai kamera lalu coba lagi.');
+    } else {
+      showCameraError('Kamera tidak dapat dimulai. Pastikan izin kamera aktif atau gunakan tombol "Ambil Foto Kamera" / "Pilih dari Galeri".');
+    }
   }
 }
 
@@ -3122,6 +3228,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderCategoryFilters();
     renderSugarLevelFilters();
     renderProducts(false);
+    renderHomeLowSugarShelf();
     renderRecentlyViewed();
     initScannerUI();
     initChat();

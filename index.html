@@ -302,309 +302,643 @@
     </section>
 
     <!-- ========================================================== -->
-    <!-- HALAMAN 1: HOME (BERSIH, SEIMBANG & TANPA PENGULANGAN) -->
+    <!-- HALAMAN 1: HOME (LANDING PAGE DETAIL DENGAN PREVIEW VISUAL SETIAP FITUR) -->
     <!-- ========================================================== -->
-    <section id="page-home" class="page-section hidden space-y-12">
-      <!-- Hero Editorial Deep Forest Teal (Bersih Tanpa Tombol Aksi) -->
-      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B3B36] via-[#0F4F48] to-[#115E59] text-white p-7 sm:p-11 shadow-xl">
-        <div class="absolute -top-24 -right-20 w-80 h-80 rounded-full bg-teal-300/15 blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 left-12 w-72 h-72 rounded-full bg-emerald-200/10 blur-3xl pointer-events-none"></div>
+    <section id="page-home" class="page-section hidden space-y-10 sm:space-y-12">
 
-        <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-7 space-y-5">
-            <h1 class="split-words font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12]">
-              Cek Kadar Gula Sebelum Kamu Minum.
-            </h1>
-            <p class="anim-hero-meta text-sm sm:text-base text-teal-50/90 leading-relaxed max-w-xl">
-              <strong>Sugar Check!</strong> menerjemahkan tabel informasi nilai gizi yang rumit menjadi indikator warna yang tegas dan konversi <strong>sendok teh</strong> secara instan.
-            </p>
-          </div>
+      <!-- 1. SPLIT HERO 2 KOLOM (HERO KIRI BERSIH TANPA TOMBOL + SPOTLIGHT KANAN) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <!-- Kolom Kiri: Deep Emerald Teal Banner (Tanpa Tombol CTA) -->
+        <div class="lg:col-span-8 relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B3B36] via-[#0F4F48] to-[#115E59] text-white p-7 sm:p-10 shadow-xl flex items-center">
+          <div class="absolute -top-24 -right-20 w-80 h-80 rounded-full bg-teal-300/15 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-24 left-12 w-72 h-72 rounded-full bg-emerald-200/10 blur-3xl pointer-events-none"></div>
 
-          <!-- Kartu Spotlight Contoh Jebakan Label -->
-          <div class="lg:col-span-5">
-            <div class="anim-hero-spotlight card-interactive bg-white text-slate-900 rounded-3xl p-6 shadow-2xl space-y-4">
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Contoh Jebakan Label</span>
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200">
-                  <span class="w-2 h-2 rounded-full bg-[#DC2626]"></span>
-                  <span>Tinggi Gula</span>
-                </span>
-              </div>
+          <div class="relative w-full grid grid-cols-1 md:grid-cols-12 gap-7 items-center">
+            <!-- Teks Hero Kiri (Bersih Tanpa Tombol) -->
+            <div class="md:col-span-7 space-y-4">
+              <h1 class="split-words font-display text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.14]">
+                Cek Kadar Gula Sebelum Kamu Minum.
+              </h1>
+              <p class="anim-hero-meta text-sm sm:text-base text-teal-50/90 leading-relaxed">
+                <strong>Sugar Check!</strong> menerjemahkan label nilai gizi minuman kemasan menjadi indikator warna lampu lalu lintas dan konversi <strong>sendok teh</strong> secara instan.
+              </p>
+            </div>
 
-              <div class="flex items-center justify-between gap-4">
-                <div>
-                  <div class="text-xs font-bold text-[#0F766E] uppercase tracking-wider">Teh Pucuk Harum</div>
-                  <div class="font-display text-xl font-extrabold text-slate-900">Teh Melati</div>
-                  <div class="text-xs text-slate-500 mt-0.5">350 ml &bull; 2 Takaran Saji</div>
+            <!-- Visual Kemasan Minuman + Bingkai Scan Laser -->
+            <div class="md:col-span-5 flex items-center justify-center">
+              <div class="anim-hero-meta relative w-full max-w-[260px] aspect-[5/4] rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-4 flex items-center justify-center overflow-hidden">
+                <!-- Sudut Bingkai Scanner Hijau -->
+                <div class="pointer-events-none absolute inset-3">
+                  <span class="absolute top-0 left-0 w-5 h-5 border-t-[3px] border-l-[3px] border-emerald-300 rounded-tl-md"></span>
+                  <span class="absolute top-0 right-0 w-5 h-5 border-t-[3px] border-r-[3px] border-emerald-300 rounded-tr-md"></span>
+                  <span class="absolute bottom-0 left-0 w-5 h-5 border-b-[3px] border-l-[3px] border-emerald-300 rounded-bl-md"></span>
+                  <span class="absolute bottom-0 right-0 w-5 h-5 border-b-[3px] border-r-[3px] border-emerald-300 rounded-br-md"></span>
+                  <span class="absolute left-2 right-2 h-0.5 bg-emerald-300 shadow-[0_0_12px_2px_rgba(110,231,183,0.9)] animate-scan-laser"></span>
                 </div>
-                <div class="text-right shrink-0">
-                  <div class="font-display text-3xl font-extrabold text-[#DC2626]">28g</div>
-                  <div class="text-xs font-semibold text-slate-500">≈ 7 sendok teh</div>
+
+                <!-- Ilustrasi 3 Kemasan Minuman (Susu Kotak, Teh Botol, Kaleng Soda) -->
+                <div class="relative z-10 flex items-end justify-center gap-1.5 pt-2">
+                  <!-- Susu Kotak -->
+                  <svg class="w-16 h-20 drop-shadow-md -mr-2" viewBox="0 0 64 76" fill="none" aria-hidden="true">
+                    <path d="M14 20L32 8L50 20V66C50 68.8 47.8 71 45 71H19C16.2 71 14 68.8 14 66V20Z" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.2"/>
+                    <path d="M14 20H50" stroke="#1D4ED8" stroke-width="2"/>
+                    <rect x="18" y="27" width="28" height="28" rx="4" fill="#DBEAFE"/>
+                    <circle cx="32" cy="41" r="8" fill="#1D4ED8"/>
+                    <text x="32" y="44" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">MLK</text>
+                  </svg>
+                  <!-- Teh Botol (Utama Tengah) -->
+                  <svg class="w-20 h-28 drop-shadow-xl z-10" viewBox="0 0 64 88" fill="none" aria-hidden="true">
+                    <rect x="25" y="4" width="14" height="7" rx="2.5" fill="#059669"/>
+                    <path d="M25 11L17 24V74C17 78.4 20.6 82 25 82H39C43.4 82 47 78.4 47 74V24L39 11H25Z" fill="#FEF3C7" stroke="#059669" stroke-width="2.2"/>
+                    <rect x="19" y="34" width="26" height="28" rx="4" fill="#059669"/>
+                    <text x="32" y="51" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">TEA</text>
+                  </svg>
+                  <!-- Kaleng Soda -->
+                  <svg class="w-16 h-20 drop-shadow-md -ml-2" viewBox="0 0 64 76" fill="none" aria-hidden="true">
+                    <rect x="16" y="16" width="32" height="54" rx="7" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.2"/>
+                    <path d="M21 16V12C21 10.9 21.9 10 23 10H41C42.1 10 43 10.9 43 12V16" stroke="#DC2626" stroke-width="2.2"/>
+                    <rect x="19" y="25" width="26" height="32" rx="4" fill="#FEE2E2"/>
+                    <circle cx="32" cy="41" r="8.5" fill="#DC2626"/>
+                    <text x="32" y="44" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">SD</text>
+                  </svg>
+                </div>
+
+                <!-- Badge Barcode Mini di Bawah Ilustrasi -->
+                <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 bg-white/95 rounded-lg px-3 py-1 shadow-md flex items-center gap-0.5">
+                  <span class="w-0.5 h-4 bg-slate-900"></span>
+                  <span class="w-1 h-4 bg-slate-900"></span>
+                  <span class="w-0.5 h-4 bg-slate-900"></span>
+                  <span class="w-0.5 h-4 bg-transparent"></span>
+                  <span class="w-1 h-4 bg-slate-900"></span>
+                  <span class="w-0.5 h-4 bg-slate-900"></span>
+                  <span class="w-1.5 h-4 bg-slate-900"></span>
+                  <span class="w-0.5 h-4 bg-transparent"></span>
+                  <span class="w-0.5 h-4 bg-slate-900"></span>
+                  <span class="w-1 h-4 bg-slate-900"></span>
+                  <span class="w-0.5 h-4 bg-slate-900"></span>
                 </div>
               </div>
-
-              <div class="p-3.5 rounded-2xl bg-rose-50/90 text-xs sm:text-sm text-rose-900 leading-relaxed">
-                Label menuliskan <strong>14g per sajian</strong>, padahal 1 botol berisi 2 sajian sehingga totalnya <strong>28g (56% batas harian)</strong>.
-              </div>
-
-              <button type="button" onclick="openProductDetail('teh-pucuk-melati')" class="btn-tactile w-full py-3 rounded-xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-sm font-bold">
-                Lihat Detail Gizi &amp; Alternatif
-              </button>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- Section 4 Langkah: Interaktif Langsung ke Halaman Website -->
-      <div class="space-y-5">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Alur Cepat 3 Detik</span>
-            <h2 class="split-words font-display text-2xl font-extrabold text-slate-900 mt-0.5">Cara Cek Gula di Sugar Check!</h2>
+        <!-- Kolom Kanan: Kartu Krem Editorial Contoh Jebakan Label -->
+        <div class="lg:col-span-4 anim-hero-spotlight card-interactive bg-[#FEF9EC] text-slate-900 rounded-3xl p-6 border border-yellow-200/90 shadow-sm flex flex-col justify-between gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 uppercase tracking-wider">
+              <svg class="w-4 h-4 text-[#DC2626]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              <span>Contoh Jebakan Label</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800">
+              <span class="w-2 h-2 rounded-full bg-[#DC2626]"></span>
+              <span>Tinggi Gula</span>
+            </span>
           </div>
-          <p class="text-sm text-slate-500">Klik langkah mana pun untuk langsung membuka fiturnya.</p>
-        </div>
 
-        <div class="anim-steps-grid grid grid-cols-1 md:grid-cols-2 gap-5">
-          <!-- BAGIAN 1 -> Langsung ke Halaman SCAN -->
-          <button type="button" onclick="navigateTo('scan')"
-            class="anim-step-card card-interactive group text-left rounded-3xl p-6 bg-[#FEF9EC] border border-yellow-200/80 hover:border-[#0B3B36] flex flex-col justify-between gap-4 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B36]/30">
-            <div class="flex items-start gap-4">
-              <div class="w-9 h-9 rounded-full bg-[#0B3B36] text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0">1</div>
-              <div class="space-y-2 flex-1">
-                <h3 class="font-display text-base sm:text-lg font-bold text-slate-900 group-hover:text-[#0B3B36] transition-colors">Pilih atau Scan Minuman</h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Pindai barcode lewat <strong>kamera live</strong>, ambil <strong>foto kemasan</strong>, atau <strong>pilih dari galeri</strong> agar Gulu AI langsung menganalisis isi gizinya.
-                </p>
-                <ul class="space-y-1 text-xs sm:text-sm text-slate-600 pt-0.5">
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0B3B36] shrink-0"></span><span>Cek otomatis 49 produk katalog &amp; produk luar database.</span></li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#0B3B36] shrink-0"></span><span>Mendukung terjemahan label gizi bahasa asing.</span></li>
-                </ul>
+          <div class="flex items-center gap-4">
+            <div class="w-20 h-24 rounded-2xl bg-white border border-yellow-200/80 flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-14 h-16" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="26" y="6" width="12" height="6" rx="2" fill="#B45309"/>
+                <path d="M26 12L20 21V52C20 55.3 22.7 58 26 58H38C41.3 58 44 55.3 44 52V21L38 12H26Z" fill="white" stroke="#B45309" stroke-width="2.2"/>
+                <rect x="21.5" y="27" width="21" height="19" rx="3" fill="#B45309" fill-opacity="0.16"/>
+                <circle cx="32" cy="36.5" r="8" fill="#B45309"/>
+                <text x="32" y="40" text-anchor="middle" fill="white" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">TP</text>
+              </svg>
+            </div>
+            <div class="min-w-0 space-y-1">
+              <div class="text-xs font-bold text-[#0F766E] uppercase tracking-wider">Teh Pucuk Harum</div>
+              <div class="font-display text-lg font-extrabold text-slate-900 leading-tight">Teh Melati</div>
+              <div class="text-xs text-slate-500">350 ml &bull; 2 Takaran Saji</div>
+              <div class="flex items-baseline gap-2 pt-1">
+                <span class="font-display text-3xl font-extrabold text-[#DC2626] leading-none">28g</span>
+                <span class="text-xs font-semibold text-slate-600">≈ 7 sendok teh</span>
               </div>
             </div>
-            <div class="pl-[52px] flex items-center gap-1.5 text-sm font-bold text-[#0B3B36]">
-              <span>Buka Scan</span>
-              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </div>
-          </button>
+          </div>
 
-          <!-- BAGIAN 2 -> Langsung ke Halaman PRODUK (Indikator 3 Warna: Hijau, Kuning, Merah) -->
-          <button type="button" onclick="navigateTo('produk')"
-            class="anim-step-card card-interactive group text-left rounded-3xl p-6 bg-white border border-slate-200/90 hover:border-[#0B3B36] flex flex-col justify-between gap-4 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B36]/30">
-            <div class="flex items-start gap-4 w-full">
-              <div class="w-9 h-9 rounded-full bg-[#0B3B36] text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0">2</div>
-              <div class="space-y-3 flex-1">
-                <h3 class="font-display text-base sm:text-lg font-bold text-slate-900 group-hover:text-[#0B3B36] transition-colors">Indikator Warna Kadar Gula</h3>
-                <div class="space-y-2">
-                  <div class="flex items-center gap-2.5 text-xs sm:text-sm bg-emerald-50/70 rounded-xl px-3.5 py-2">
-                    <span class="w-3 h-3 rounded-full bg-[#059669] shrink-0"></span>
-                    <div><strong class="text-emerald-900">Warna Hijau:</strong> <span class="text-slate-700">Rendah gula (≤ 5g)</span></div>
-                  </div>
-                  <div class="flex items-center gap-2.5 text-xs sm:text-sm bg-yellow-50/90 rounded-xl px-3.5 py-2">
-                    <span class="w-3 h-3 rounded-full bg-[#EAB308] shrink-0"></span>
-                    <div><strong class="text-yellow-900">Warna Kuning:</strong> <span class="text-slate-700">Gula sedang (6–15g)</span></div>
-                  </div>
-                  <div class="flex items-center gap-2.5 text-xs sm:text-sm bg-rose-50/70 rounded-xl px-3.5 py-2">
-                    <span class="w-3 h-3 rounded-full bg-[#DC2626] shrink-0"></span>
-                    <div><strong class="text-rose-900">Warna Merah:</strong> <span class="text-slate-700">Tinggi gula (&gt; 15g)</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="pl-[52px] flex items-center gap-1.5 text-sm font-bold text-[#0B3B36]">
-              <span>Lihat Produk</span>
-              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </div>
-          </button>
+          <p class="p-3 rounded-2xl bg-white/85 border border-rose-200/70 text-xs sm:text-sm text-rose-950 leading-relaxed">
+            Label tertulis <strong>14g per sajian</strong>, padahal 1 botol = 2 sajian sehingga totalnya <strong>28g (56% batas harian)</strong>.
+          </p>
 
-          <!-- BAGIAN 3 -> Langsung ke Halaman PRODUK -->
-          <button type="button" onclick="navigateTo('produk')"
-            class="anim-step-card card-interactive group text-left rounded-3xl p-6 bg-white border border-slate-200/90 hover:border-[#0B3B36] flex flex-col justify-between gap-4 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B36]/30">
-            <div class="flex items-start gap-4">
-              <div class="w-9 h-9 rounded-full bg-[#0B3B36] text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0">3</div>
-              <div class="space-y-1.5">
-                <h3 class="font-display text-base sm:text-lg font-bold text-slate-900 group-hover:text-[#0B3B36] transition-colors">Bandingkan Hingga 6 Produk</h3>
-                <p class="text-sm text-slate-600 leading-relaxed">Ragu memilih di minimarket? Pilih hingga 6 minuman sekaligus untuk melihat perbandingan lengkap gula, kalori, lemak, natrium, dan peringkat teraman.</p>
-              </div>
-            </div>
-            <div class="pl-[52px] flex items-center gap-1.5 text-sm font-bold text-[#0B3B36]">
-              <span>Bandingkan Produk</span>
-              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </div>
-          </button>
-
-          <!-- BAGIAN 4 -> Langsung ke Halaman CATATAN / BATASAN GULA HARIAN -->
-          <button type="button" onclick="openProfilPage('catatan')"
-            class="anim-step-card card-interactive group text-left rounded-3xl p-6 bg-[#FEF9EC] border border-yellow-200/80 hover:border-[#0B3B36] flex flex-col justify-between gap-4 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0B3B36]/30">
-            <div class="flex items-start gap-4">
-              <div class="w-9 h-9 rounded-full bg-[#0B3B36] text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0">4</div>
-              <div class="space-y-1.5">
-                <h3 class="font-display text-base sm:text-lg font-bold text-slate-900 group-hover:text-[#0B3B36] transition-colors">Catat Batas Harian 50g</h3>
-                <p class="text-sm text-slate-600 leading-relaxed">Pantau riwayat konsumsi setiap hari. Jika total asupan memenuhi atau melewati 50g, alarm peringatan berbunyi dan mengingatkanmu minum air putih.</p>
-              </div>
-            </div>
-            <div class="pl-[52px] flex items-center gap-1.5 text-sm font-bold text-[#0B3B36]">
-              <span>Buka Catatan Gula</span>
-              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </div>
+          <button type="button" onclick="openProductDetail('teh-pucuk-melati')" class="btn-tactile w-full py-3 rounded-xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-sm font-bold">
+            Lihat Detail Gizi
           </button>
         </div>
       </div>
 
-      <!-- 8 Kartu Kategori Simetris (7 Kategori + Semua Produk — Tanpa Kartu Yatim) -->
-      <div class="space-y-5">
+      <!-- 2. PITA SOROTAN FITUR (FEATURE RIBBON STRIP) -->
+      <div class="anim-home-ribbon rounded-2xl bg-[#0B3B36] text-teal-50 px-5 py-3.5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-sm font-semibold tracking-wide">
+          <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>49 Produk Kemasan</span>
+          <span class="hidden sm:inline text-teal-400/60">&bull;</span>
+          <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#EAB308]"></span>3 Warna Traffic Light</span>
+          <span class="hidden sm:inline text-teal-400/60">&bull;</span>
+          <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-teal-300"></span>Scan Label Asing</span>
+          <span class="hidden sm:inline text-teal-400/60">&bull;</span>
+          <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-rose-400"></span>Batas Harian 50g</span>
+        </div>
+      </div>
+
+      <!-- 3. JELAJAHI KATEGORI MINUMAN (8 KARTU IKON SIMETRIS DI LATAR MINT LEMBUT) -->
+      <div class="rounded-3xl bg-[#E6F4F1]/65 border border-[#0B3B36]/10 p-6 sm:p-8 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
           <div>
-            <h2 class="split-words font-display text-2xl font-extrabold text-slate-900">Jelajahi Kategori Minuman</h2>
-            <p class="text-sm text-slate-500 mt-0.5">49 minuman kemasan di Indonesia, termasuk 16 pilihan rendah gula (≤ 5g).</p>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#0F766E]">7 Kategori Terpisah + Semua</span>
+            <h2 class="split-words font-display text-2xl font-extrabold text-slate-900 mt-0.5">Jelajahi Kategori Minuman</h2>
           </div>
-          <button type="button" onclick="navigateTo('produk')" class="self-start sm:self-auto text-sm font-bold text-[#0F766E] hover:text-[#0B3B36] flex items-center gap-1 transition-colors">
-            <span>Buka Katalog</span>
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </button>
+          <p class="text-sm text-slate-600">Pilih kategori untuk langsung menyaring katalog 49 minuman kemasan.</p>
         </div>
 
-        <div class="anim-cats-grid grid grid-cols-2 sm:grid-cols-4 gap-3.5">
-          <button type="button" onclick="goToCategory('Milk')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+        <div class="anim-cats-grid grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
+          <button type="button" onclick="goToCategory('Milk')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8"></path><path d="M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2"></path><path d="M7 15a6.472 6.472 0 0 1 5 0 6.47 6.47 0 0 0 5 0"></path></svg>
             </div>
-            <div class="min-w-0">
+            <div>
               <div class="text-sm font-bold text-slate-900">Milk</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <button type="button" onclick="goToCategory('Juice')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+          <button type="button" onclick="goToCategory('Juice')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 5V2"></path><path d="M12 5c2-2 4-2 5-1"></path></svg>
             </div>
-            <div class="min-w-0">
+            <div>
               <div class="text-sm font-bold text-slate-900">Juice</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <button type="button" onclick="goToCategory('Yogurt')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+          <button type="button" onclick="goToCategory('Yogurt')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12"></path><path d="M7 8l1.2 12.1A2 2 0 0 0 10.2 22h3.6a2 2 0 0 0 2-1.9L17 8"></path><path d="M9 8V5a3 3 0 0 1 6 0v3"></path></svg>
             </div>
-            <div class="min-w-0">
+            <div>
               <div class="text-sm font-bold text-slate-900">Yogurt</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <button type="button" onclick="goToCategory('Kopi')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+          <button type="button" onclick="goToCategory('Kopi')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"></path><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path><line x1="6" y1="2" x2="6" y2="4"></line><line x1="10" y1="2" x2="10" y2="4"></line><line x1="14" y1="2" x2="14" y2="4"></line></svg>
             </div>
-            <div class="min-w-0">
+            <div>
               <div class="text-sm font-bold text-slate-900">Kopi</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <button type="button" onclick="goToCategory('Teh')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+          <button type="button" onclick="goToCategory('Teh')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
             </div>
-            <div class="min-w-0">
+            <div>
               <div class="text-sm font-bold text-slate-900">Teh</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <button type="button" onclick="goToCategory('Ice Coconut')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+          <button type="button" onclick="goToCategory('Ice Coconut')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
             </div>
-            <div class="min-w-0">
-              <div class="text-sm font-bold text-slate-900 truncate">Ice Coconut</div>
+            <div>
+              <div class="text-sm font-bold text-slate-900">Coconut</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <button type="button" onclick="goToCategory('Soda')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center shrink-0 transition-colors duration-300">
+          <button type="button" onclick="goToCategory('Soda')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0B3B36] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-[#F4F7F5] text-[#0B3B36] group-hover:bg-[#0B3B36] group-hover:text-white flex items-center justify-center transition-colors">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="3"></rect><line x1="9" y1="2" x2="15" y2="2"></line><line x1="6" y1="10" x2="18" y2="10"></line></svg>
             </div>
-            <div class="min-w-0">
+            <div>
               <div class="text-sm font-bold text-slate-900">Soda</div>
               <div class="text-xs text-slate-500">7 Produk</div>
             </div>
           </button>
 
-          <!-- Kartu ke-8: Semua Produk (49) untuk Keseimbangan Grid Sempurna -->
-          <button type="button" onclick="goToCategory('Semua')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-[#E6F4F1] border border-[#0B3B36]/20 hover:border-[#0B3B36] text-left flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-[#0B3B36] text-white flex items-center justify-center shrink-0">
+          <button type="button" onclick="goToCategory('Semua')" class="anim-cat-card card-interactive group p-4 rounded-2xl bg-[#0B3B36] text-white border border-[#0B3B36] hover:bg-[#115E59] flex flex-col items-center text-center gap-2.5">
+            <div class="w-11 h-11 rounded-xl bg-white/15 text-white flex items-center justify-center">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
             </div>
-            <div class="min-w-0">
-              <div class="text-sm font-bold text-[#0B3B36]">Semua</div>
-              <div class="text-xs font-medium text-[#0F766E]">49 Produk</div>
+            <div>
+              <div class="text-sm font-bold text-white">Semua</div>
+              <div class="text-xs text-teal-100">49 Produk</div>
             </div>
           </button>
         </div>
       </div>
 
-      <!-- 2 Kartu Edukasi Sejajar (Saling Melengkapi, Tanpa Pengulangan Warna) -->
-      <div class="anim-edu-grid grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="anim-edu-card card-interactive bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm flex flex-col justify-between space-y-5">
-          <div class="space-y-3">
-            <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#F4F7F5] text-[#0B3B36] text-xs font-bold">
-              Panduan Kemenkes RI &amp; WHO
-            </span>
-            <h2 class="split-words font-display text-xl font-extrabold text-slate-900">Batas Aman Gula Harian: 50 Gram / Hari</h2>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Anjuran konsumsi gula harian untuk dewasa maksimal <strong>50 gram per hari</strong>, atau setara sekitar <strong>12 sendok teh</strong> (1 sendok teh ≈ 4 gram). Angka ini sudah mencakup seluruh makanan dan minuman dalam sehari.
-            </p>
+      <!-- 4. SHOWCASE FITUR 1 & 2 (PREVIEW VISUAL BERGANTIAN / ALTERNATING) -->
+      <div class="anim-showcase-stack space-y-6">
+        <!-- BLOK A: KATALOG 49 PRODUK & KOMPARASI MAKS 6 MINUMAN -->
+        <div class="anim-showcase-card bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Kiri: Mini-UI Preview Peringkat Perbandingan & Tabel Nutrisi -->
+          <div class="lg:col-span-6 rounded-2xl bg-[#F8FAF9] border border-slate-200/80 p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-sm font-extrabold text-slate-900">Pratinjau Perbandingan Produk</span>
+              <span class="px-2.5 py-1 rounded-full bg-[#E6F4F1] text-[#0B3B36] text-xs font-bold">Maks 6 Produk</span>
+            </div>
+
+            <!-- 3 Baris Peringkat Mini (#1 Hijau -> #2 Kuning -> #3 Merah) -->
+            <div class="space-y-3">
+              <div class="bg-white rounded-xl p-3 border border-emerald-200/80 space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="w-6 h-6 rounded-lg bg-[#059669] text-white text-xs font-extrabold flex items-center justify-center shrink-0">#1</span>
+                    <span class="font-bold text-slate-900 truncate">Ito En Oi Ocha</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold shrink-0">0g &bull; Hijau</span>
+                </div>
+                <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-[#059669] rounded-full" style="width: 6%"></div>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-xl p-3 border border-slate-200/80 space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="w-6 h-6 rounded-lg bg-slate-200 text-slate-700 text-xs font-extrabold flex items-center justify-center shrink-0">#2</span>
+                    <span class="font-bold text-slate-900 truncate">Hydro Coco 250 ml</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-yellow-50 text-yellow-800 border border-yellow-300 text-xs font-bold shrink-0">10g &bull; Kuning</span>
+                </div>
+                <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-[#EAB308] rounded-full" style="width: 36%"></div>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-xl p-3 border border-slate-200/80 space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="w-6 h-6 rounded-lg bg-slate-200 text-slate-700 text-xs font-extrabold flex items-center justify-center shrink-0">#3</span>
+                    <span class="font-bold text-slate-900 truncate">Teh Melati 350 ml</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200 text-xs font-bold shrink-0">28g &bull; Merah</span>
+                </div>
+                <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-[#DC2626] rounded-full" style="width: 92%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cuplikan Tabel Nutrisi Mini -->
+            <div class="bg-white rounded-xl border border-slate-200/80 overflow-hidden text-xs">
+              <div class="grid grid-cols-4 bg-[#0B3B36] text-white font-bold px-3 py-2">
+                <span>Nutrisi</span>
+                <span class="text-center">Oi Ocha</span>
+                <span class="text-center">Hydro</span>
+                <span class="text-center">Teh Melati</span>
+              </div>
+              <div class="grid grid-cols-4 px-3 py-2 border-b border-slate-100">
+                <span class="font-semibold text-slate-600">Gula</span>
+                <span class="text-center font-bold text-[#059669]">0g</span>
+                <span class="text-center font-bold text-[#CA8A04]">10g</span>
+                <span class="text-center font-bold text-[#DC2626]">28g</span>
+              </div>
+              <div class="grid grid-cols-4 px-3 py-2 border-b border-slate-100">
+                <span class="font-semibold text-slate-600">Kalori</span>
+                <span class="text-center text-slate-700">0 kkal</span>
+                <span class="text-center text-slate-700">60 kkal</span>
+                <span class="text-center text-slate-700">120 kkal</span>
+              </div>
+              <div class="grid grid-cols-4 px-3 py-2">
+                <span class="font-semibold text-slate-600">Sajian</span>
+                <span class="text-center text-slate-700">1 sajian</span>
+                <span class="text-center text-slate-700">1 sajian</span>
+                <span class="text-center text-slate-700">2 sajian</span>
+              </div>
+            </div>
           </div>
-          <div class="grid grid-cols-3 gap-3 pt-1">
-            <div class="bg-[#F8FAF9] rounded-2xl p-3.5 text-center">
-              <div class="font-display text-2xl font-extrabold text-[#0B3B36]">50g</div>
-              <div class="text-xs font-medium text-slate-500 mt-0.5">Maks / Hari</div>
+
+          <!-- Kanan: Penjelasan + 3 Pill Warna + Link -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Katalog 49 Produk &amp; Komparasi</span>
+              <h2 class="split-words font-display text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Bandingkan Hingga 6 Minuman Sekaligus</h2>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Cari, saring berdasarkan level gula, dan bandingkan 49 minuman kemasan populer secara berdampingan. Kamu langsung melihat peringkat paling aman beserta selisih sendok teh, kalori, lemak, dan natriumnya.
+              </p>
             </div>
-            <div class="bg-[#F8FAF9] rounded-2xl p-3.5 text-center">
-              <div class="font-display text-2xl font-extrabold text-[#0B3B36]">≈ 12</div>
-              <div class="text-xs font-medium text-slate-500 mt-0.5">Sendok Teh</div>
+
+            <div class="flex flex-wrap gap-2.5">
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#059669]"></span>
+                <span>Hijau &le; 5g Rendah</span>
+              </span>
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-yellow-50 border border-yellow-300 text-xs sm:text-sm font-bold text-yellow-900">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#EAB308]"></span>
+                <span>Kuning 6–15g Sedang</span>
+              </span>
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-rose-50 border border-rose-200 text-xs sm:text-sm font-bold text-rose-900">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#DC2626]"></span>
+                <span>Merah &gt; 15g Tinggi</span>
+              </span>
             </div>
-            <div class="bg-[#F8FAF9] rounded-2xl p-3.5 text-center">
-              <div class="font-display text-2xl font-extrabold text-[#0B3B36]">4g</div>
-              <div class="text-xs font-medium text-slate-500 mt-0.5">Per 1 sdt</div>
+
+            <button type="button" onclick="navigateTo('produk')" class="btn-tactile inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-sm font-bold shadow-sm">
+              <span>Lihat Katalog Produk</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- BLOK B: SCANNER PINTAR (KAMERA LIVE, GALERI & LABEL BAHASA ASING) -->
+        <div class="anim-showcase-card bg-[#E6F4F1]/65 rounded-3xl border border-[#0B3B36]/10 p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Kiri: Penjelasan + 3 Poin Centang SVG -->
+          <div class="lg:col-span-6 space-y-5 order-2 lg:order-1">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Scanner Pintar</span>
+              <h2 class="split-words font-display text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Scan Kamera, Galeri &amp; Label Bahasa Asing</h2>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Menemukan minuman impor atau kemasan yang belum kamu hafal gizinya? Pindai langsung lewat kamera, unggah foto dari galeri, atau tempel teks label bahasa asing agar otomatis dianalisis di Gulu AI.
+              </p>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Scan Barcode Kamera Live</strong> untuk pencocokan cepat ke database katalog dan Open Food Facts.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Ambil Foto atau Pilih Galeri</strong> — foto kemasan langsung tampil di ruang chat bersama evaluasinya.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Terjemahan Otomatis Jepang, Korea &amp; Inggris</strong> ke Bahasa Indonesia lengkap dengan rekomendasi rendah gula.</span>
+              </li>
+            </ul>
+
+            <button type="button" onclick="navigateTo('scan')" class="btn-tactile inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-sm font-bold shadow-sm">
+              <span>Buka Halaman Scan</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+
+          <!-- Kanan: Mini-UI Preview Viewfinder Kamera Gelap + Kartu Terjemahan Label -->
+          <div class="lg:col-span-6 order-1 lg:order-2">
+            <div class="relative rounded-3xl bg-[#072724] p-5 sm:p-6 text-white shadow-lg overflow-hidden">
+              <div class="flex items-center justify-between text-xs mb-4">
+                <span class="inline-flex items-center gap-2 font-bold text-emerald-300">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  <span>Live Scanner</span>
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-white/10 text-teal-100 font-semibold">Auto → Gulu AI</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+                <!-- Viewfinder Botol -->
+                <div class="sm:col-span-6 relative aspect-[4/4] rounded-2xl bg-slate-950/85 border border-teal-800/80 flex items-center justify-center overflow-hidden p-4">
+                  <div class="pointer-events-none absolute inset-3">
+                    <span class="absolute top-0 left-0 w-5 h-5 border-t-[3px] border-l-[3px] border-emerald-400 rounded-tl-md"></span>
+                    <span class="absolute top-0 right-0 w-5 h-5 border-t-[3px] border-r-[3px] border-emerald-400 rounded-tr-md"></span>
+                    <span class="absolute bottom-0 left-0 w-5 h-5 border-b-[3px] border-l-[3px] border-emerald-400 rounded-bl-md"></span>
+                    <span class="absolute bottom-0 right-0 w-5 h-5 border-b-[3px] border-r-[3px] border-emerald-400 rounded-br-md"></span>
+                    <span class="absolute left-2 right-2 h-0.5 bg-emerald-400 shadow-[0_0_12px_2px_rgba(52,211,153,0.9)] animate-scan-laser"></span>
+                  </div>
+                  <svg class="w-20 h-24 relative z-10" viewBox="0 0 64 80" fill="none" aria-hidden="true">
+                    <rect x="25" y="4" width="14" height="7" rx="2.5" fill="#10B981"/>
+                    <path d="M25 11L18 22V68C18 72.4 21.6 76 26 76H38C42.4 76 46 72.4 46 68V22L39 11H25Z" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2"/>
+                    <rect x="20" y="30" width="24" height="26" rx="4" fill="#0B3B36"/>
+                    <text x="32" y="46" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">抹茶</text>
+                  </svg>
+                </div>
+
+                <!-- Kartu Mengambang Terjemahan Label -->
+                <div class="sm:col-span-6 rounded-2xl bg-[#FEF9EC] text-slate-900 p-4 border border-yellow-300/80 shadow-md space-y-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-extrabold text-yellow-900">Terjemahan Label</span>
+                    <svg class="w-4 h-4 text-yellow-800 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6"></path><path d="M4 14l6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="M22 22l-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+                  </div>
+                  <div class="text-xs font-semibold text-slate-600">Jepang (日本語) &rarr; Indonesia</div>
+                  <div class="space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between bg-white px-3 py-2 rounded-xl border border-yellow-200">
+                      <span class="text-slate-600">Gula Total</span>
+                      <span class="font-extrabold text-[#DC2626]">24g</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white px-3 py-2 rounded-xl border border-yellow-200">
+                      <span class="text-slate-600">Kalori</span>
+                      <span class="font-bold text-slate-900">165 kkal</span>
+                    </div>
+                  </div>
+                  <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold">
+                    <span class="w-2 h-2 rounded-full bg-[#DC2626]"></span>
+                    <span>Tingkat Gula: Tinggi</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="anim-edu-card card-interactive bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm space-y-4">
-          <div class="space-y-1.5">
-            <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#F4F7F5] text-[#0B3B36] text-xs font-bold">
-              Cerdas Baca Kemasan
-            </span>
-            <h2 class="split-words font-display text-xl font-extrabold text-slate-900">3 Tips Anti Jebakan Label</h2>
+        <!-- 5. SHOWCASE FITUR 3 & 4 (GULU AI & CATATAN GULA 50G) -->
+        <!-- BLOK C: ASISTEN AI GULU -->
+        <div class="anim-showcase-card bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Kiri: Mini-UI Preview Chat Luas Gulu AI -->
+          <div class="lg:col-span-6 rounded-2xl bg-[#F8FAF9] border border-slate-200/80 overflow-hidden shadow-sm">
+            <!-- Sub-Header Mini -->
+            <div class="bg-white border-b border-slate-200/80 px-4 py-3 flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-[#0B3B36] text-white flex items-center justify-center text-sm shrink-0">🤖</div>
+                <div>
+                  <div class="font-display text-sm font-extrabold text-[#0B3B36] leading-tight">Gulu AI</div>
+                  <div class="text-xs text-emerald-700 font-semibold flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                    <span>Online</span>
+                  </div>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-[#F4F7F5] text-[#0B3B36] text-xs font-bold">Chat Lega</span>
+            </div>
+
+            <!-- Isi Percakapan Mini -->
+            <div class="p-4 space-y-3.5">
+              <div class="flex justify-end">
+                <div class="rounded-2xl rounded-br-sm bg-[#0B3B36] text-white px-3.5 py-2 text-xs sm:text-sm max-w-[85%]">
+                  Rekomendasi teh rendah gula yang aman diminum setiap hari?
+                </div>
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="flex items-center gap-2">
+                  <div class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center text-xs">🤖</div>
+                  <span class="text-xs font-bold text-[#0B3B36]">Gulu AI</span>
+                </div>
+                <div class="rounded-2xl bg-white border border-emerald-200 p-3.5 space-y-2">
+                  <div class="text-xs font-bold text-[#059669] uppercase tracking-wider">Rekomendasi Lebih Sehat (Hijau &le; 5g)</div>
+                  <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    Coba <strong>Ito En Oi Ocha (0g)</strong> atau <strong>Teh Botol Tawar (0g)</strong> — bebas gula tambahan &amp; 0 kalori, menghemat 28g gula dibanding teh melati manis.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Input Pill Melayang Mini -->
+              <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-full p-1.5 pl-3 text-xs text-slate-400">
+                <span class="w-7 h-7 rounded-full bg-[#F4F7F5] text-[#0B3B36] flex items-center justify-center font-bold shrink-0">+</span>
+                <span class="flex-1 truncate">Tanya Gulu tentang gula, kalori, atau produk...</span>
+                <span class="px-3 py-1.5 rounded-full bg-[#0B3B36] text-white font-bold shrink-0">Kirim</span>
+              </div>
+            </div>
           </div>
-          <div class="space-y-3">
-            <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-[#F8FAF9]">
-              <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
-              <div class="text-sm text-slate-600 leading-relaxed">
-                <strong class="text-slate-900">Cek Jumlah Sajian per Kemasan:</strong> Jika tertulis 2 sajian, kalikan 2 angka gulanya agar tahu total 1 botol penuh.
-              </div>
+
+          <!-- Kanan: Penjelasan + 3 Poin Centang SVG -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Asisten AI Gulu</span>
+              <h2 class="split-words font-display text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Evaluasi &amp; Rekomendasi dari Gulu AI</h2>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Tanya langsung ke asisten AI khusus gula minuman kemasan dalam ruang baca yang lega. Gulu otomatis menilai hasil scan-mu dan memberi alternatif yang lebih sehat lengkap dengan alasannya.
+              </p>
             </div>
-            <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-[#F8FAF9]">
-              <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
-              <div class="text-sm text-slate-600 leading-relaxed">
-                <strong class="text-slate-900">Bedakan Gula Alami vs Tambahan:</strong> Laktosa pada susu plain jauh lebih aman daripada sirup gula tambahan di soda.
-              </div>
+
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#E6F4F1] text-[#0B3B36] flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Evaluasi Cepat &amp; Personal</strong> untuk setiap hasil scan kamera, galeri, maupun nama produk.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#E6F4F1] text-[#0B3B36] flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Rekomendasi Alternatif Rendah Gula + Alasan</strong> yang selaras dengan kategori minuman pilihanmu.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#E6F4F1] text-[#0B3B36] flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Informasi Gizi Interaktif</strong> dengan sekali klik untuk mencatat minuman ke riwayat harian.</span>
+              </li>
+            </ul>
+
+            <button type="button" onclick="navigateTo('chat')" class="btn-tactile inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-sm font-bold shadow-sm">
+              <span>Tanya Gulu AI</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- BLOK D: PEMANTAUAN HARIAN 50G, ALARM & PRIVASI AKUN -->
+        <div class="anim-showcase-card bg-[#E6F4F1]/65 rounded-3xl border border-[#0B3B36]/10 p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Kiri: Penjelasan + 3 Poin Centang SVG -->
+          <div class="lg:col-span-6 space-y-5 order-2 lg:order-1">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Pemantauan Harian</span>
+              <h2 class="split-words font-display text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Catatan Gula 50g, Alarm &amp; Privasi Akun</h2>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Catat setiap minuman yang kamu konsumsi per tanggal agar total gula harian tetap dalam batas anjuran Kemenkes RI &amp; WHO (50g/hari), lengkap dengan pengingat suara dan perlindungan privasi data pribadi.
+              </p>
             </div>
-            <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-[#F8FAF9]">
-              <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
-              <div class="text-sm text-slate-600 leading-relaxed">
-                <strong class="text-slate-900">Bagi 4 untuk Sendok Teh:</strong> Membagi gram gula dengan 4 langsung memperlihatkan berapa sendok teh gula yang diminum.
+
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Pantau Batas Harian 50g (≈ 12 sdt)</strong> lengkap dengan rincian gizi lipat dan riwayat per tanggal.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Alarm Suara 1,5 Detik &amp; Pengingat Air Putih</strong> otomatis aktif begitu konsumsi mencapai atau melewati 50g.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#0B3B36] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span><strong>Privasi Akun Terlindungi</strong> — email, nomor HP, dan tanggal lahir otomatis disamarkan setelah masuk.</span>
+              </li>
+            </ul>
+
+            <button type="button" onclick="openProfilPage('catatan')" class="btn-tactile inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-[#0B3B36] hover:bg-[#115E59] text-white text-sm font-bold shadow-sm">
+              <span>Buka Catatan Gula</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+
+          <!-- Kanan: Mini-UI Preview Progress Gula Hari Ini + Pengingat Air Putih + Privasi -->
+          <div class="lg:col-span-6 order-1 lg:order-2">
+            <div class="bg-white rounded-3xl border border-slate-200/90 shadow-md p-6 space-y-5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-base font-extrabold text-slate-900">Progress Gula Hari Ini</span>
+                <span class="px-2.5 py-1 rounded-full bg-yellow-50 border border-yellow-300 text-yellow-900 text-xs font-bold">Mendekati Batas</span>
+              </div>
+
+              <!-- Visual Meteran Busur SVG + Angka 42g / 50g -->
+              <div class="flex flex-col items-center justify-center py-2">
+                <div class="relative w-52 h-28 flex items-end justify-center">
+                  <svg class="w-52 h-28" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                    <path d="M 22 106 A 88 88 0 0 1 198 106" stroke="#E2E8F0" stroke-width="16" stroke-linecap="round" />
+                    <path d="M 22 106 A 88 88 0 0 1 182 54" stroke="#EAB308" stroke-width="16" stroke-linecap="round" />
+                  </svg>
+                  <div class="absolute bottom-1 text-center">
+                    <div class="font-display text-3xl font-extrabold text-slate-900 leading-none">42g <span class="text-base font-semibold text-slate-400">/ 50g</span></div>
+                    <div class="text-xs font-semibold text-slate-500 mt-1">84% batas harian &bull; ≈ 10,5 sdt</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pill Pengingat Air Putih -->
+              <div class="p-3.5 rounded-2xl bg-rose-50 border border-rose-200 flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-[#DC2626] text-white flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                </span>
+                <div class="text-xs sm:text-sm text-rose-950 leading-snug">
+                  <strong>Segera Minum Air Putih saat &ge; 50g!</strong> Alarm suara 1,5 detik aktif otomatis.
+                </div>
+              </div>
+
+              <!-- Badge Privasi Terlindungi -->
+              <div class="flex items-center justify-between gap-2 pt-1 border-t border-slate-100 text-xs">
+                <span class="inline-flex items-center gap-1.5 font-bold text-[#0B3B36]">
+                  <svg class="w-4 h-4 text-[#059669]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  <span>Privasi Terlindungi</span>
+                </span>
+                <span class="text-slate-500">Email &amp; No. HP disamarkan otomatis</span>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- 6. RAK "PILIHAN RENDAH GULA (<= 5G)" LANGSUNG DARI KATALOG -->
+      <div class="space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#059669]">Rekomendasi Hijau Paling Aman</span>
+            <h2 class="split-words font-display text-2xl font-extrabold text-slate-900 mt-0.5">Pilihan Rendah Gula (&le; 5g)</h2>
+          </div>
+          <button type="button" onclick="navigateTo('produk'); selectSugarLevel('Rendah')" class="self-start sm:self-auto text-sm font-bold text-[#0F766E] hover:text-[#0B3B36] flex items-center gap-1 transition-colors">
+            <span>Lihat Semua 16 Pilihan Hijau</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
+        </div>
+
+        <div id="home-low-sugar-shelf" class="anim-lowsugar-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </div>
+
+      <!-- 7. FOOTER BAR MINIMALIS HIJAU ZAMRUD TUA -->
+      <footer class="rounded-2xl bg-[#0B3B36] text-teal-100 px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+        <div class="flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded-lg bg-white/15 flex items-center justify-center text-white shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path><path d="M9 13l2 2 4-4"></path></svg>
+          </span>
+          <span class="font-display text-sm sm:text-base font-extrabold text-white">Sugar Check! &mdash; Cerdas Cek Gula Kemasan</span>
+        </div>
+        <span class="text-xs text-teal-200/85">Panduan Kadar Gula Harian Kemenkes RI &amp; WHO (50g / Hari)</span>
+      </footer>
     </section>
 
     <!-- ========================================================== -->
@@ -1328,7 +1662,7 @@
 
   <!-- Data 49 Produk & Sampel Label Bahasa Asing -->
   <script src="data.js"></script>
-  <!-- Logika Utama Sugar Check! v12 -->
+  <!-- Logika Utama Sugar Check! v13 -->
   <script src="app.js"></script>
 </body>
 </html>
